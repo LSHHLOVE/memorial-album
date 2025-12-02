@@ -3,7 +3,7 @@ import { Card } from '@/components/ui/card';
 
 export const GrowthPage: React.FC = () => {
   const photos = [
-    '/Thankful/images/4.jpg',
+    '/src/assets/images/3.jpg',
   ];
 
   return (

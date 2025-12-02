@@ -1,17 +1,20 @@
 import React, { useState } from 'react';
 import { Navigation } from './Navigation';
 import { BannerPhotoWall } from './BannerPhotoWall';
-import { BackgroundMusic } from './BackgroundMusic';
 import { GratitudePage } from './GratitudePage';
 import { EnlightenmentPage } from './EnlightenmentPage';
 import { GuidancePage } from './GuidancePage';
 import { GrowthPage } from './GrowthPage';
+import { MusicPlayer } from './MusicPlayer';
 
 export const HomePage: React.FC = () => {
   const [currentPage, setCurrentPage] = useState('home');
 
-  // 使用public/images目录下的所有照片创建滚动照片墙
-  const photos = Array.from({length: 21}, (_, i) => `/Thankful/images/${i + 1}.jpg`);
+  // 使用assets/images目录下的照片创建滚动照片墙
+  const photos = [
+    '/src/assets/images/1.jpg',
+    '/src/assets/images/2.jpg'
+  ];
 
   // 渲染当前页面
   const renderCurrentPage = () => {
@@ -33,7 +36,7 @@ export const HomePage: React.FC = () => {
   if (currentPage !== 'home') {
     return (
       <div className="relative">
-        <BackgroundMusic />
+        <MusicPlayer />
         <div className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
           <div className="container mx-auto px-3 py-2">
             <Navigation currentPage={currentPage} onNavigate={setCurrentPage} />
@@ -49,7 +52,7 @@ export const HomePage: React.FC = () => {
   // 主页内容
   return (
     <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50">
-      <BackgroundMusic />
+      <MusicPlayer />
       <div className="container mx-auto px-4 py-4 max-w-7xl">
         {/* 导航区域 - 最前面 */}
         <Navigation currentPage={currentPage} onNavigate={setCurrentPage} />
