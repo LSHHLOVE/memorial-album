@@ -1,6 +1,5 @@
 import React from 'react';
 import { Card } from '@/components/ui/card';
-import { Briefcase } from 'lucide-react';
 
 export const GratitudePage: React.FC = () => {
   const photos = [

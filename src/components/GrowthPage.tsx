@@ -1,6 +1,5 @@
 import React from 'react';
 import { Card } from '@/components/ui/card';
-import { Music } from 'lucide-react';
 
 export const GrowthPage: React.FC = () => {
   const photos = [

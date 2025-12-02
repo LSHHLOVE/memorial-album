@@ -16,8 +16,8 @@
     "lint:fix": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0 --fix",
     "type-check": "tsc --noEmit",
     "type-check:watch": "tsc --noEmit --watch",
-    "clean": "rm -rf dist",
-    "prebuild": "pnpm run clean",
+    "clean": "rmdir /s /q dist 2>nul || exit 0",
+    "prebuild": "npm run clean",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },

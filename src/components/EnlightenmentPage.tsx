@@ -1,6 +1,5 @@
 import React from 'react';
 import { Card } from '@/components/ui/card';
-import { BookOpen } from 'lucide-react';
 
 export const EnlightenmentPage: React.FC = () => {
   const photos = [
