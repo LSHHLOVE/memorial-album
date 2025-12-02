@@ -4,7 +4,7 @@ import { Briefcase } from 'lucide-react';
 
 export const GratitudePage: React.FC = () => {
   const photos = [
-    '/src/assets/images/photo-1.jpg', // 使用本地照片
+    '/images/1.jpg', // 使用public/images/1.jpg
   ];
 
   return (
@@ -13,7 +13,7 @@ export const GratitudePage: React.FC = () => {
         {/* 标题区域 */}
         <div className="text-center mb-8 animate-fade-in">
           <h1 className="text-2xl md:text-3xl font-bold text-gray-800 mb-3">
-            知遇之恩
+            博士后招聘面试：感恩认可，有幸同行
           </h1>
           <div className="w-20 h-1 bg-gradient-to-r from-red-400 via-orange-400 to-yellow-400 mx-auto rounded-full"></div>
         </div>
@@ -22,13 +22,9 @@ export const GratitudePage: React.FC = () => {
         <div className="space-y-6">
           {/* 主要感谢内容 */}
           <Card className="bg-white/80 backdrop-blur-sm border-0 shadow-lg p-5 animate-fade-in-up">
-            <div className="flex items-center mb-3">
-              <Briefcase className="w-5 h-5 text-orange-500 mr-2" />
-              <h3 className="text-base font-semibold text-gray-800">宝贵机会</h3>
-            </div>
             <p className="text-gray-700 leading-relaxed text-sm">
-              衷心感谢您当初给予我宝贵的博士后机会，将我招入团队。
-              那段时光是我职业生涯的坚实起点，您的信任与认可对我而言是莫大的鼓励与支持。
+              还记得博士后面试的时候，特别感谢您的认可和包容，给了我加入团队的机会。
+              这份知遇之恩，是我学术路上的重要阶梯，始终铭记于心。
             </p>
           </Card>
 
@@ -37,12 +33,12 @@ export const GratitudePage: React.FC = () => {
             {photos.map((photo, index) => (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-400 mx-auto max-w-xl"
+                className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-400 mx-auto max-w-xl flex justify-center"
               >
                 <img
                   src={photo}
                   alt={`团队照片 ${index + 1}`}
-                  className="w-full h-48 object-cover"
+                  className="max-w-full max-h-96 object-contain"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>

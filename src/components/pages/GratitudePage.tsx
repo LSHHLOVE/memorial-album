@@ -4,17 +4,19 @@ import { Heart, Users, Handshake } from 'lucide-react';
 
 export const GratitudePage: React.FC = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50 py-8 px-4">
+    <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50 py-6 sm:py-8 px-4">
       <div className="max-w-4xl mx-auto">
         {/* 标题区域 */}
-        <div className="text-center mb-12 animate-fade-in">
-          <div className="flex justify-center mb-4">
-            <Heart className="w-16 h-16 text-red-500 animate-pulse" />
+        <div className="text-center mb-12 sm:mb-16 animate-fade-in">
+          <div className="flex justify-center mb-4 sm:mb-6">
+            <div className="p-3 sm:p-4 bg-gradient-to-br from-red-100 to-pink-100 rounded-full">
+              <Heart className="w-10 h-10 sm:w-12 sm:h-12 text-red-500 animate-pulse" />
+            </div>
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
-            知遇之恩
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-4 sm:mb-6 px-4">
+            博士后招聘面试：感恩认可，有幸同行
           </h1>
-          <div className="w-24 h-1 bg-gradient-to-r from-red-400 to-orange-400 mx-auto rounded-full"></div>
+          <div className="w-16 h-1 sm:w-20 bg-gradient-to-r from-red-400 via-orange-400 to-yellow-400 mx-auto rounded-full shadow-sm"></div>
         </div>
 
         {/* 主要内容 */}
@@ -22,17 +24,17 @@ export const GratitudePage: React.FC = () => {
           <CardContent className="p-8">
             <div className="flex items-center mb-6">
               <Handshake className="w-8 h-8 text-orange-500 mr-3" />
-              <h2 className="text-2xl font-semibold text-gray-800">感恩之心</h2>
+              <h3 className="text-xl font-semibold text-gray-800">感恩之心</h3>
             </div>
             <div className="text-lg text-gray-700 leading-relaxed space-y-4">
               <p className="animate-fade-in-up">
-                衷心感谢您当初给予我宝贵的博士后机会，将我招入团队。
+                还记得博士后面试的时候，特别感谢您的认可和包容，给了我加入团队的机会。
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-                那段时光是我职业生涯的坚实起点，您的信任与认可对我而言是莫大的鼓励与支持。
+                这份知遇之恩，是我学术路上的重要阶梯，始终铭记于心。
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
-                每当回想起那段初入职场的日子，心中总是充满感激之情。
+                每当回想起那段面试和入职的日子，心中总是充满感激之情。
               </p>
             </div>
           </CardContent>

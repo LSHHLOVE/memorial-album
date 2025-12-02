@@ -38,7 +38,7 @@ export default defineConfig({
   ],
   server: {
     host: '0.0.0.0', // 允许外网访问
-    port: 5173,       // 端口号
+    port: 3000,       // 端口号改为3000
     open: false,      // 不自动打开浏览器
   },
   resolve: {

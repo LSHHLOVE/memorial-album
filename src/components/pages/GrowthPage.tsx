@@ -4,17 +4,19 @@ import { Music, Heart, Smile, Sparkles, Activity } from 'lucide-react';
 
 export const GrowthPage: React.FC = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-pink-50 via-purple-50 to-indigo-50 py-8 px-4">
+    <div className="min-h-screen bg-gradient-to-br from-pink-50 via-purple-50 to-indigo-50 py-6 sm:py-8 px-4">
       <div className="max-w-4xl mx-auto">
         {/* 标题区域 */}
-        <div className="text-center mb-12 animate-fade-in">
-          <div className="flex justify-center mb-4">
-            <Sparkles className="w-16 h-16 text-purple-500 animate-pulse" />
+        <div className="text-center mb-12 sm:mb-16 animate-fade-in">
+          <div className="flex justify-center mb-4 sm:mb-6">
+            <div className="p-3 sm:p-4 bg-gradient-to-br from-pink-100 to-purple-100 rounded-full">
+              <Sparkles className="w-10 h-10 sm:w-12 sm:h-12 text-purple-500 animate-pulse" />
+            </div>
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
-            成长之乐
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-4 sm:mb-6 px-4">
+            全面发展：感恩包容，解锁多元自我
           </h1>
-          <div className="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto rounded-full"></div>
+          <div className="w-16 h-1 sm:w-20 bg-gradient-to-r from-pink-400 via-purple-400 to-indigo-400 mx-auto rounded-full shadow-sm"></div>
         </div>
 
         {/* 主要内容 */}
@@ -22,17 +24,17 @@ export const GrowthPage: React.FC = () => {
           <CardContent className="p-8">
             <div className="flex items-center mb-6">
               <Heart className="w-8 h-8 text-pink-500 mr-3" />
-              <h2 className="text-2xl font-semibold text-gray-800">快乐成长</h2>
+              <h3 className="text-xl font-semibold text-gray-800">快乐成长</h3>
             </div>
             <div className="text-lg text-gray-700 leading-relaxed space-y-4">
               <p className="animate-fade-in-up">
-                感谢部门支持我们全面发展，营造了活跃的文艺氛围。
+                也特别感谢您鼓励我多方面尝试，不光让我专注学术，还敢在文艺方面大胆展示自己。
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
                 参与文艺晚会、学习舞蹈等经历，不仅丰富了工作生活，也让我在身心愉悦中不断进步。
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
-                每一次的文艺活动都让我感受到团队大家庭的温暖，这份珍贵的回忆将永远珍藏心底。
+                这份包容让我学会了平衡生活和工作，也更懂得了热爱的意义。
               </p>
             </div>
           </CardContent>

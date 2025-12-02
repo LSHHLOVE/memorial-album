@@ -25,21 +25,21 @@ export const Navigation: React.FC<NavigationProps> = ({ currentPage, onNavigate 
     },
     {
       id: 'enlightenment',
-      label: '启迪之光',
+      label: '教育启迪',
       icon: Lightbulb,
       color: 'from-blue-400 to-purple-400',
       bgColor: 'hover:bg-blue-50'
     },
     {
       id: 'guidance',
-      label: '指路之师',
+      label: '科研指导',
       icon: Compass,
       color: 'from-green-400 to-teal-400',
       bgColor: 'hover:bg-green-50'
     },
     {
       id: 'growth',
-      label: '成长之乐',
+      label: '多元成长',
       icon: Sparkles,
       color: 'from-pink-400 to-purple-400',
       bgColor: 'hover:bg-pink-50'
@@ -47,9 +47,9 @@ export const Navigation: React.FC<NavigationProps> = ({ currentPage, onNavigate 
   ];
 
   return (
-    <Card className="bg-white/90 backdrop-blur-sm border shadow-lg sticky top-4 z-40">
-      <div className="flex justify-center items-center p-4">
-        <div className="flex flex-wrap justify-center gap-2 md:gap-4">
+    <Card className="bg-white/95 backdrop-blur-sm border shadow-lg sticky top-4 z-40">
+      <div className="flex justify-center items-center py-2 px-3">
+        <div className="flex flex-wrap justify-center gap-1 sm:gap-2">
           {navigationItems.map((item) => {
             const IconComponent = item.icon;
             const isActive = currentPage === item.id;
@@ -59,15 +59,17 @@ export const Navigation: React.FC<NavigationProps> = ({ currentPage, onNavigate 
                 key={item.id}
                 onClick={() => onNavigate(item.id)}
                 className={`
-                  flex flex-col items-center justify-center px-3 py-2 md:px-4 md:py-3 rounded-lg transition-all duration-300
+                  flex items-center justify-center px-2 py-1.5 sm:px-3 sm:py-2 rounded-md transition-all duration-300 min-w-0
                   ${isActive
-                    ? `bg-gradient-to-r ${item.color} text-white shadow-lg transform scale-105`
-                    : `${item.bgColor} text-gray-700 hover:shadow-md`
+                    ? `bg-gradient-to-r ${item.color} text-white shadow-md transform scale-105`
+                    : `${item.bgColor} text-gray-700 hover:shadow-sm`
                   }
                 `}
               >
-                <IconComponent className="w-5 h-5 md:w-6 md:h-6 mb-1" />
-                <span className="text-xs md:text-sm font-medium">{item.label}</span>
+                <IconComponent className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
+                <span className="ml-1 text-xs sm:text-sm font-medium truncate max-w-[3rem] sm:max-w-[4rem]">
+                  {item.label}
+                </span>
               </button>
             );
           })}

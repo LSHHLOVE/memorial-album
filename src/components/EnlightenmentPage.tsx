@@ -4,7 +4,7 @@ import { BookOpen } from 'lucide-react';
 
 export const EnlightenmentPage: React.FC = () => {
   const photos = [
-    '/src/assets/images/photo-2.jpg', // 使用本地照片
+    '/images/2.jpg', // 使用public/images/2.jpg
   ];
 
   return (
@@ -13,7 +13,7 @@ export const EnlightenmentPage: React.FC = () => {
         {/* 标题区域 */}
         <div className="text-center mb-8 animate-fade-in">
           <h1 className="text-2xl md:text-3xl font-bold text-gray-800 mb-3">
-            启迪之光
+            劳动 STEM 教育引路人：感恩指引，爱上劳动教育
           </h1>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-400 via-purple-400 to-indigo-400 mx-auto rounded-full"></div>
         </div>
@@ -22,14 +22,9 @@ export const EnlightenmentPage: React.FC = () => {
         <div className="space-y-6">
           {/* 主要感谢内容 */}
           <Card className="bg-white/80 backdrop-blur-sm border-0 shadow-lg p-5 animate-fade-in-up">
-            <div className="flex items-center mb-3">
-              <BookOpen className="w-5 h-5 text-blue-500 mr-2" />
-              <h3 className="text-base font-semibold text-gray-800">教育启迪</h3>
-            </div>
             <p className="text-gray-700 leading-relaxed text-sm">
-              感谢您引领我走进中小学劳动STEM教育的广阔天地。
-              在此期间，我有幸结识了许多优秀同仁，聆听了一系列富有启发的课程，
-              对劳动教育有了更深的理解与热爱，受益匪浅。
+              感恩您带我走进劳动、STEM 教育的广阔天地，让我有机会认识很多优秀的老师，听了不少精彩的课。
+              每次交流都有新收获，也让我真正喜欢上劳动教育，明确了自己的专业方向。
             </p>
           </Card>
 
@@ -38,12 +33,12 @@ export const EnlightenmentPage: React.FC = () => {
             {photos.map((photo, index) => (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-400 mx-auto max-w-xl"
+                className="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-400 mx-auto max-w-xl flex justify-center"
               >
                 <img
                   src={photo}
                   alt={`教育照片 ${index + 1}`}
-                  className="w-full h-48 object-cover"
+                  className="max-w-full max-h-96 object-contain"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>

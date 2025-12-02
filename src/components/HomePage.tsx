@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
-import { BackgroundMusic } from './BackgroundMusic';
 import { Navigation } from './Navigation';
 import { BannerPhotoWall } from './BannerPhotoWall';
-import { MusicPlayer } from './MusicPlayer';
+import { BackgroundMusic } from './BackgroundMusic';
 import { GratitudePage } from './GratitudePage';
 import { EnlightenmentPage } from './EnlightenmentPage';
 import { GuidancePage } from './GuidancePage';
@@ -11,13 +10,8 @@ import { GrowthPage } from './GrowthPage';
 export const HomePage: React.FC = () => {
   const [currentPage, setCurrentPage] = useState('home');
 
-  // 使用本地照片创建滚动照片墙
-  const photos = [
-    '/src/assets/images/photo-1.jpg', // 第一张图片
-    '/src/assets/images/photo-2.jpg', // 第二张图片
-    '/src/assets/images/photo-1.jpg', // 重复第一张图片以实现无缝循环
-    '/src/assets/images/photo-2.jpg', // 重复第二张图片以实现无缝循环
-  ];
+  // 使用public/images目录下的所有照片创建滚动照片墙
+  const photos = Array.from({length: 21}, (_, i) => `/images/${i + 1}.jpg`);
 
   // 渲染当前页面
   const renderCurrentPage = () => {
@@ -40,12 +34,12 @@ export const HomePage: React.FC = () => {
     return (
       <div className="relative">
         <BackgroundMusic />
-        <div className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm">
-          <div className="container mx-auto px-4 py-2">
+        <div className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+          <div className="container mx-auto px-3 py-2">
             <Navigation currentPage={currentPage} onNavigate={setCurrentPage} />
           </div>
         </div>
-        <div className="pt-20">
+        <div className="pt-16 sm:pt-20">
           {renderCurrentPage()}
         </div>
       </div>
@@ -56,17 +50,26 @@ export const HomePage: React.FC = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50">
       <BackgroundMusic />
-
       <div className="container mx-auto px-4 py-4 max-w-7xl">
         {/* 导航区域 - 最前面 */}
         <Navigation currentPage={currentPage} onNavigate={setCurrentPage} />
 
         {/* 主标题区域 */}
-        <div className="text-center py-6 animate-fade-in">
-          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-800 mb-3 animate-fade-in-up">
+        <div className="text-center py-8 sm:py-12 animate-fade-in">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-6 sm:mb-8 animate-fade-in-up px-4">
             感恩之旅，感谢有您
           </h1>
-          <div className="w-24 h-1 bg-gradient-to-r from-red-400 via-orange-400 to-yellow-400 mx-auto rounded-full animate-scale-in"></div>
+          <div className="w-20 h-1 sm:w-24 lg:w-32 bg-gradient-to-r from-red-400 via-orange-400 to-yellow-400 mx-auto rounded-full animate-scale-in shadow-sm"></div>
+        </div>
+
+        {/* 主页引言 */}
+        <div className="max-w-4xl mx-auto mb-12 animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
+          <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-orange-100 p-6 sm:p-8">
+            <p className="text-lg sm:text-xl text-gray-700 leading-relaxed text-center">
+              记忆里的每一段温暖时光，都离不开您的照顾与指引。
+              这份心意，想借着照片和音乐，慢慢说给您听。
+            </p>
+          </div>
         </div>
 
         {/* 横幅式照片墙 */}
@@ -76,13 +79,7 @@ export const HomePage: React.FC = () => {
             className="py-6 px-4"
           />
         </div>
-
-        {/* 音乐播放器 */}
-        <div className="my-8">
-          <MusicPlayer className="w-full max-w-lg mx-auto" />
-        </div>
-
-        </div>
+      </div>
     </div>
   );
 };

@@ -4,17 +4,19 @@ import { BookOpen, Lightbulb, GraduationCap, Users } from 'lucide-react';
 
 export const EnlightenmentPage: React.FC = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 py-8 px-4">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 py-6 sm:py-8 px-4">
       <div className="max-w-4xl mx-auto">
         {/* 标题区域 */}
-        <div className="text-center mb-12 animate-fade-in">
-          <div className="flex justify-center mb-4">
-            <Lightbulb className="w-16 h-16 text-yellow-500 animate-pulse" />
+        <div className="text-center mb-12 sm:mb-16 animate-fade-in">
+          <div className="flex justify-center mb-4 sm:mb-6">
+            <div className="p-3 sm:p-4 bg-gradient-to-br from-yellow-100 to-orange-100 rounded-full">
+              <Lightbulb className="w-10 h-10 sm:w-12 sm:h-12 text-yellow-500 animate-pulse" />
+            </div>
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
-            启迪之光
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-4 sm:mb-6 px-4">
+            劳动 STEM 教育引路人：感恩指引，爱上劳动教育
           </h1>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-400 mx-auto rounded-full"></div>
+          <div className="w-16 h-1 sm:w-20 bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400 mx-auto rounded-full shadow-sm"></div>
         </div>
 
         {/* 主要内容 */}
@@ -22,17 +24,17 @@ export const EnlightenmentPage: React.FC = () => {
           <CardContent className="p-8">
             <div className="flex items-center mb-6">
               <BookOpen className="w-8 h-8 text-blue-500 mr-3" />
-              <h2 className="text-2xl font-semibold text-gray-800">教育之光</h2>
+              <h3 className="text-xl font-semibold text-gray-800">教育之光</h3>
             </div>
             <div className="text-lg text-gray-700 leading-relaxed space-y-4">
               <p className="animate-fade-in-up">
-                感谢您引领我走进中小学劳动STEM教育的广阔天地。
+                特别感谢您带我走进劳动 STEM 教育这个领域，让我有机会认识很多优秀的老师，听了不少精彩的课。
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-                在此期间，我有幸结识了许多优秀同仁，聆听了一系列富有启发的课程，对劳动教育有了更深的理解与热爱，受益匪浅。
+                每次交流都有新收获，也让我真正喜欢上劳动教育，明确了自己的专业方向。
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
-                每一次的学习与交流，都让我对教育事业有了新的认识和感悟。
+                这段经历让我对教育事业有了更深的理解与热爱，受益匪浅。
               </p>
             </div>
           </CardContent>

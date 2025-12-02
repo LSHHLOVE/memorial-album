@@ -4,17 +4,19 @@ import { Compass, FileText, Search, Award, PenTool } from 'lucide-react';
 
 export const GuidancePage: React.FC = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50 py-8 px-4">
+    <div className="min-h-screen bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50 py-6 sm:py-8 px-4">
       <div className="max-w-4xl mx-auto">
         {/* 标题区域 */}
-        <div className="text-center mb-12 animate-fade-in">
-          <div className="flex justify-center mb-4">
-            <Compass className="w-16 h-16 text-emerald-500 animate-pulse" />
+        <div className="text-center mb-12 sm:mb-16 animate-fade-in">
+          <div className="flex justify-center mb-4 sm:mb-6">
+            <div className="p-3 sm:p-4 bg-gradient-to-br from-emerald-100 to-teal-100 rounded-full">
+              <Compass className="w-10 h-10 sm:w-12 sm:h-12 text-emerald-500 animate-pulse" />
+            </div>
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
-            指路之师
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-4 sm:mb-6 px-4">
+            指导做课题：感恩点拨，助力科研成长
           </h1>
-          <div className="w-24 h-1 bg-gradient-to-r from-green-400 to-teal-400 mx-auto rounded-full"></div>
+          <div className="w-16 h-1 sm:w-20 bg-gradient-to-r from-green-400 via-emerald-400 to-teal-400 mx-auto rounded-full shadow-sm"></div>
         </div>
 
         {/* 主要内容 */}
@@ -22,17 +24,17 @@ export const GuidancePage: React.FC = () => {
           <CardContent className="p-8">
             <div className="flex items-center mb-6">
               <Compass className="w-8 h-8 text-green-500 mr-3" />
-              <h2 className="text-2xl font-semibold text-gray-800">悉心指导</h2>
+              <h3 className="text-xl font-semibold text-gray-800">悉心指导</h3>
             </div>
             <div className="text-lg text-gray-700 leading-relaxed space-y-4">
               <p className="animate-fade-in-up">
-                在课题研究的道路上，深深感谢您从项目申报、报告撰写到开题论证等各个环节所给予的悉心指导与宝贵建议。
+                从开题梳理思路，到研究中遇到问题想办法解决，您都给了我特别细致的指导。
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-                您的点拨让我在研究能力上获得了显著成长，每一个建议都如灯塔般指引着我前进的方向。
+                您总能一下子点出关键，帮我少走弯路、打牢基础。
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
-                正是您的耐心教导，让我在学术研究的道路上越走越坚定。
+                这份毫无保留的帮助，让我在科研上进步很大，也让我在学术研究的道路上越走越坚定。
               </p>
             </div>
           </CardContent>
