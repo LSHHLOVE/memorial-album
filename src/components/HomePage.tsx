@@ -11,7 +11,7 @@ export const HomePage: React.FC = () => {
   const [currentPage, setCurrentPage] = useState('home');
 
   // 使用public/images目录下的所有照片创建滚动照片墙
-  const photos = Array.from({length: 21}, (_, i) => `/images/${i + 1}.jpg`);
+  const photos = Array.from({length: 21}, (_, i) => `/Thankful/images/${i + 1}.jpg`);
 
   // 渲染当前页面
   const renderCurrentPage = () => {

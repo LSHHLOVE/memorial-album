@@ -3,7 +3,7 @@ import { Card } from '@/components/ui/card';
 
 export const EnlightenmentPage: React.FC = () => {
   const photos = [
-    '/images/2.jpg', // 使用public/images/2.jpg
+    '/Thankful/images/2.jpg',
   ];
 
   return (
