@@ -92,7 +92,7 @@ export const BackgroundMusic: React.FC = () => {
         loop
         preload="auto"
       >
-        <source src="/Thankful/music/夏筠妍、赵英俊 - 我就要和你在一起 (纯音乐).mp3" type="audio/mpeg" />
+        <source src="/Thankful/music/gratitude-music.mp3" type="audio/mpeg" />
         您的浏览器不支持音频元素。
       </audio>
 
